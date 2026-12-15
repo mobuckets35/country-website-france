@@ -31,7 +31,7 @@ nav a{
   text-align:center;
 }
 img{
-  width:25%
+  width: 25%;
 }
 
 {box-sizing: border-box}
@@ -46,7 +46,7 @@ img{
 /* Make the image to responsive */
 .image {
   display: block;
-  width: 100%;
+  width: 113%;
   height: auto;
 }
 
